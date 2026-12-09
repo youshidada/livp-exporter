@@ -1,0 +1,7 @@
+Tests/artifacts/
+Tests/*.exe
+*.exe
+!/LIVP视频导出.exe
+导出的视频/
+导出的文件/
+*.tmp
