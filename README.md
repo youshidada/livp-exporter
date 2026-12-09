@@ -4,7 +4,7 @@ Windows 桌面小工具，支持拖入 LIVP、普通照片或整个文件夹，�
 
 ## 下载与使用
 
-在仓库的 **Releases** 页面下载 `LIVP视频导出.exe`，双击运行。无需安装 Python 或 FFmpeg。运行环境为 Windows 和 .NET Framework 4.5 或以上版本。
+在仓库的 [Releases](https://github.com/youshidada/livp-exporter/releases/latest) 页面下载 `LIVP-Exporter.exe`，双击运行。无需安装 Python 或 FFmpeg。运行环境为 Windows 和 .NET Framework 4.5 或以上版本。
 
 1. 拖入文件或文件夹，也可以点击“添加文件”。
 2. 选择 LIVP 导出为“视频”或“照片”。
